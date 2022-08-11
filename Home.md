@@ -1,1 +1,1 @@
-请访问: [infinityexpansion.guizhanss.wiki](https://infinityexpansion.guizhanss.wiki/)
+请访问: https://slimefun-addons-wiki.guizhanss.cn/infinity-expansion/
